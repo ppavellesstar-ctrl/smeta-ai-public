@@ -1,0 +1,9 @@
+streamlit
+pandas
+pdfplumber
+python-docx
+fpdf2
+fuzzywuzzy
+python-LevenshteSSION
+plotly
+openpyxl
